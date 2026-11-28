@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "context7": {
+      "type": "http",
+      "url": "https://mcp.context7.com/mcp"
+    },
+    "workcontrol": {
+      "command": "node",
+      "args": ["C:/Users/<user>/.workcontrol/mcp/server.mjs"]
+    }
+  },
+  "_izoh": [
+    "Claude in Chrome bu faylda emas: Chrome kengaytmasi orqali ulanadi, Claude Code'da /chrome.",
+    "workcontrol ixtiyoriy. Token faqat ~/.workcontrol/token faylida, bu yerga yozilmaydi.",
+    "Loyiha ildizida .mcp.json nomi bilan saqlasa bo'ladi; _izoh maydonini olib tashla."
+  ]
+}

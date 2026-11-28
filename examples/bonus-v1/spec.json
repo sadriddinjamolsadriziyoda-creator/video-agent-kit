@@ -1,0 +1,187 @@
+{
+ "loyiha": "raos",
+ "nom": "BONUS",
+ "mavzu": "RAOS'dan foydalanish: saytni topish → Kirish → login → Bosh sahifa; afzalliklar va do'kon turlari",
+ "hook_turi": "savol",
+ "auditoriya": "Demo uchun ariza qoldirgan yoki qoldirmoqchi bo'lgan do'kon egasi",
+ "ogriq": "yangi tizimga qanday kirish va undan nima olishni bilmaslik",
+ "insight": "45 soniyada butun yo'lni ko'rsa, tizim oson ekaniga ishonadi",
+ "nega_loyiha": "Jamoliddin 26.11: bonus video — qisqa qo'llanma, kamera kursor ortidan diagonal rakursda, brauzerda qidiruv, haqiqiy sahifalar, afzalliklar, do'kon turlari",
+ "nega_mavzu": "fakt koddan (Pos-cosmetics origin/main cae187d5): landing Header/Hero/segments, web (auth)/login, (admin) Sidebar + dashboard StatCards, uz.json; o'zi ro'yxatdan o'tish sahifasi yo'q (faqat login va parolni tiklash)",
+ "referens": "prompt-motion.com uslubi (uzluksiz kadr, through-line, beat map) — faqat uslub",
+ "vizual_konsepsiya": "bitta uzluksiz film (KitFilm): brauzer 3D diagonal tekislikda, kamera kursor ortidan yuradi; moviy fokus through-line; haqiqiy RAOS sahifalari; raqamlar NAMUNA; oxirida yirik RAOS logosi + bitta CTA",
+ "rasmlar": [],
+ "musiqa_teglar": "corporate,upbeat",
+ "muqova": {
+  "bg": "rs_bonus_cover_bg.png",
+  "title": "RAOS'ga<br>qanday<br>*kiriladi?*",
+  "sub": "",
+  "center": true,
+  "logo": "raos-mark.png",
+  "wordmark": "RAOS"
+ },
+ "opisaniya": "Ariza qoldirdingiz, jamoamiz sizga login berdi. Endi nima qilasiz?\nBrauzerda raos.uz ni ochasiz, yuqoridagi «Kirish» tugmasini bosasiz, email va parolni kiritasiz. Bosh sahifada bugungi buyurtmalar, foyda va kam qolgan tovarlar bitta ekranda turadi.\nInternet uzilsa ham savdo to'xtamaydi, tizim o'zbek, rus va ingliz tillarida ishlaydi, kunlik hisobot Telegram'ga o'zi keladi.\nVideodagi raqamlar namuna.\nDemo uchun ariza: raos.uz\n\n#raos #kassa #dokon #biznes #toshkent",
+ "jurnal_izoh": "bonus: qo'llanma film (KitFilm), 45 s, kamera kursor ortidan diagonal; diktor VoiceLab Javohir, kayfiyat teglari",
+ "ovoz_engine": "voicelab",
+ "ovoz_tezlik": 1.0,
+ "ovoz_voice": "voice_fa56cecf-9b0b-45ba-9ec3-494efb5b301f",
+ "ovoz_model": "lison-v2",
+ "musiqa_id": "744",
+ "musiqa_start": 15.0,
+ "sahnalar": [
+  {
+   "layout": "KitFilm",
+   "durBeats": 8,
+   "kayfiyat": "excited",
+   "ovoz": "Raosga qanday kiriladi? Qisqacha ko‘rsatamiz!",
+   "props": {
+    "scene": 0,
+    "beats": [
+     8,
+     10,
+     10,
+     13,
+     17,
+     12,
+     10,
+     12
+    ]
+   }
+  },
+  {
+   "layout": "KitFilm",
+   "durBeats": 10,
+   "kayfiyat": "calm",
+   "ovoz": "Brauzerda raos nuqta uz deb yozing va saytni oching.",
+   "props": {
+    "scene": 1,
+    "beats": [
+     8,
+     10,
+     10,
+     13,
+     17,
+     12,
+     10,
+     12
+    ]
+   }
+  },
+  {
+   "layout": "KitFilm",
+   "durBeats": 10,
+   "kayfiyat": "calm",
+   "ovoz": "Yuqori o‘ngdagi Kirish tugmasini bosing.",
+   "props": {
+    "scene": 2,
+    "beats": [
+     8,
+     10,
+     10,
+     13,
+     17,
+     12,
+     10,
+     12
+    ]
+   }
+  },
+  {
+   "layout": "KitFilm",
+   "durBeats": 13,
+   "kayfiyat": "calm",
+   "ovoz": "Imeyl va parolni kiriting. Ularni ariza qoldirgach, jamoamiz beradi.",
+   "props": {
+    "scene": 3,
+    "beats": [
+     8,
+     10,
+     10,
+     13,
+     17,
+     12,
+     10,
+     12
+    ]
+   }
+  },
+  {
+   "layout": "KitFilm",
+   "durBeats": 17,
+   "kayfiyat": "happy",
+   "ovoz": "Bosh sahifada bugungi buyurtmalar, foyda va kam qolgan tovarlar — hammasi bitta ekranda.",
+   "props": {
+    "scene": 4,
+    "beats": [
+     8,
+     10,
+     10,
+     13,
+     17,
+     12,
+     10,
+     12
+    ]
+   }
+  },
+  {
+   "layout": "KitFilm",
+   "durBeats": 12,
+   "kayfiyat": "excited",
+   "ovoz": "Internet uzilsa ham savdo to‘xtamaydi. Uch tilda ishlaydi. Hisobot esa Telegramga o‘zi keladi.",
+   "props": {
+    "scene": 5,
+    "beats": [
+     8,
+     10,
+     10,
+     13,
+     17,
+     12,
+     10,
+     12
+    ]
+   }
+  },
+  {
+   "layout": "KitFilm",
+   "durBeats": 10,
+   "kayfiyat": "happy",
+   "ovoz": "Kosmetika, kiyim, oziq-ovqat, telefon do‘koni — barchasiga mos.",
+   "props": {
+    "scene": 6,
+    "beats": [
+     8,
+     10,
+     10,
+     13,
+     17,
+     12,
+     10,
+     12
+    ]
+   }
+  },
+  {
+   "layout": "KitFilm",
+   "durBeats": 12,
+   "kayfiyat": "excited",
+   "ovoz": "Demo uchun raos nuqta uz saytida ariza qoldiring.",
+   "props": {
+    "scene": 7,
+    "beats": [
+     8,
+     10,
+     10,
+     13,
+     17,
+     12,
+     10,
+     12
+    ]
+   }
+  }
+ ],
+ "sifat": "yuqori",
+ "grain": false
+}

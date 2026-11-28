@@ -1,0 +1,27 @@
+# Kalitlar va sirlar
+.env
+.env.*
+*.key
+*_key
+.voicelab_key
+.muxlisa_key
+token
+auth.json
+
+# Media (repoga kirmaydi)
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.png
+*.jpg
+*.jpeg
+out/
+work/
+
+# Tizim
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+.DS_Store

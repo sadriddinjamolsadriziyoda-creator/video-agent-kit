@@ -1,0 +1,265 @@
+{
+ "loyiha": "raos",
+ "nom": "HISOBOTV4",
+ "mavzu": "Kunlik savdo hisoboti har kuni 20:00 da Telegram'ga keladi",
+ "hook_turi": "savol",
+ "auditoriya": "O'zbekistondagi 1–3 filialli do'kon egasi, kun davomida do'konda emas",
+ "ogriq": "savdoni bilish uchun kechqurun do'konga borish yoki kassirga qo'ng'iroq",
+ "insight": "egasi raqamni telefonida, Telegram'da ko'rishni xohlaydi",
+ "nega_loyiha": "26.11 kontent rejasi: kunlik hisobot (Sardor 26.11 izohlari: 20–25 s, bo'sh joysiz kadrlar, haqiqiy Telegram ko'rinishi)",
+ "nega_mavzu": "fakt bot kodidan (origin/main c562f5c6): cron 20:00 Asia/Tashkent, formatDailyReport, setMyCommands menyusi, formatLowStockAlert (har soat)",
+ "referens": "-",
+ "vizual_konsepsiya": "odamsiz, bitta uslub (navy + cyan, Montserrat sarlavhalar); telefon bir joyda turadi, ichida haqiqiy Telegram (dark) ekrani: qulf ekranida 20:00 bildirishnoma → chatdagi hisobot → Menyu tugmasi → kam qoldiq xabari; raqamlar NAMUNA; oxirida yirik RAOS logosi + bitta CTA",
+ "ovoz_speaker": 1,
+ "sahnalar": [
+  {
+   "layout": "KitText",
+   "durBeats": 8,
+   "ovoz": "Do‘konga bormasdan bugungi savdoni bilasizmi?",
+   "props": {
+    "lines": [
+     "Do'konga bormasdan",
+     "bugungi savdoni",
+     "*bilasizmi?*"
+    ],
+    "size": 112,
+    "linesAt": [
+     0.2,
+     4.1,
+     5.8
+    ]
+   },
+   "kayfiyat": "sad"
+  },
+  {
+   "layout": "KitTgLock",
+   "durBeats": 7,
+   "ovoz": "Soat yigirmada hisobot Telegramga o‘zi keladi.",
+   "props": {
+    "kicker": "Har kuni · 20:00",
+    "headline": "Hisobot Telegram'ga *o'zi keladi*",
+    "date": "Payshanba, 26-noyabr",
+    "fromTime": "19:59",
+    "toTime": "20:00",
+    "flipAt": 1.3,
+    "notifyAt": 2.2,
+    "preview": [
+     "📊 Kunlik hisobot — 26.11.2026",
+     "🛒 Buyurtmalar",
+     "Soni: 46 ta",
+     "Jami: 8 420 000 so'm"
+    ]
+   },
+   "kayfiyat": "happy"
+  },
+  {
+   "layout": "KitTgReport",
+   "durBeats": 10,
+   "ovoz": "Buyurtmalar, qaytarishlar, to‘lov usullari, top mahsulotlar.",
+   "props": {
+    "kicker": "Kunlik hisobot",
+    "headline": "Bugungi savdo — *bitta xabarda*",
+    "time": "20:00",
+    "header": "📊 *Kunlik hisobot* — 26.11.2026",
+    "sections": [
+     {
+      "h": "🛒 *Buyurtmalar*",
+      "rows": [
+       "Soni: 46 ta",
+       "Jami: 8 420 000 so'm",
+       "Chegirma: 120 000 so'm"
+      ]
+     },
+     {
+      "h": "↩️ *Qaytarishlar*",
+      "rows": [
+       "Soni: 2 ta",
+       "Summa: 180 000 so'm"
+      ]
+     },
+     {
+      "h": "💰 *Sof daromad: 8 240 000 so'm*",
+      "rows": []
+     },
+     {
+      "h": "💳 *To'lov usullari*",
+      "rows": [
+       "• CASH: 5 120 000 so'm",
+       "• TERMINAL: 2 480 000 so'm",
+       "• CLICK: 640 000 so'm"
+      ]
+     },
+     {
+      "h": "🏆 *Top mahsulotlar*",
+      "rows": [
+       "1. Shampun 400 ml — 960 000 so'm",
+       "2. Krem 50 ml — 720 000 so'm"
+      ]
+     }
+    ],
+    "sectionsAt": [
+     0.5,
+     2.5,
+     3.9,
+     4.7,
+     7.2
+    ]
+   },
+   "kayfiyat": "excited"
+  },
+  {
+   "layout": "KitTgMenu",
+   "durBeats": 6,
+   "ovoz": "Kun davomida ham — menyuda bitta tugma.",
+   "props": {
+    "kicker": "Kun davomida ham",
+    "headline": "Menyuda *bitta tugma*",
+    "time": "14:25",
+    "history": {
+     "header": "📊 *Kunlik hisobot* — 26.11.2026",
+     "sections": [
+      {
+       "h": "🛒 *Buyurtmalar*",
+       "rows": [
+        "Soni: 41 ta",
+        "Jami: 7 650 000 so'm",
+        "Chegirma: 95 000 so'm"
+       ]
+      },
+      {
+       "h": "↩️ *Qaytarishlar*",
+       "rows": [
+        "Soni: 1 ta",
+        "Summa: 90 000 so'm"
+       ]
+      },
+      {
+       "h": "💰 *Sof daromad: 7 560 000 so'm*",
+       "rows": []
+      },
+      {
+       "h": "💳 *To'lov usullari*",
+       "rows": [
+        "• CASH: 4 700 000 so'm",
+        "• TERMINAL: 2 260 000 so'm",
+        "• CLICK: 600 000 so'm"
+       ]
+      },
+      {
+       "h": "🏆 *Top mahsulotlar*",
+       "rows": [
+        "1. Krem 50 ml — 864 000 so'm",
+        "2. Shampun 400 ml — 720 000 so'm"
+       ]
+      }
+     ]
+    },
+    "historyTime": "20:00",
+    "items": [
+     "Botni ishga tushirish / Hisobni bog'lash",
+     "Bugungi savdo hisoboti",
+     "Joriy kun savdo statistikasi",
+     "Barcode bo'yicha stok tekshirish",
+     "Telefon bo'yicha mijoz qarzi",
+     "Aktiv smenalar holati",
+     "Kam qolgan mahsulotlar",
+     "Muddati yaqin mahsulotlar"
+    ],
+    "activeIndex": 1,
+    "openAt": 1.2,
+    "tapAt": 3.6
+   },
+   "kayfiyat": "happy"
+  },
+  {
+   "layout": "KitTgAlert",
+   "durBeats": 6,
+   "ovoz": "Tovar kam qolsa — ogohlantiradi.",
+   "props": {
+    "kicker": "Kam qoldiq",
+    "headline": "Tovar kam qolsa — *ogohlantiradi*",
+    "time": "15:00",
+    "history": {
+     "header": "📊 *Kunlik hisobot* — 26.11.2026",
+     "sections": [
+      {
+       "h": "🛒 *Buyurtmalar*",
+       "rows": [
+        "Soni: 46 ta",
+        "Jami: 8 420 000 so'm",
+        "Chegirma: 120 000 so'm"
+       ]
+      },
+      {
+       "h": "↩️ *Qaytarishlar*",
+       "rows": [
+        "Soni: 2 ta",
+        "Summa: 180 000 so'm"
+       ]
+      },
+      {
+       "h": "💰 *Sof daromad: 8 240 000 so'm*",
+       "rows": []
+      },
+      {
+       "h": "💳 *To'lov usullari*",
+       "rows": [
+        "• CASH: 5 120 000 so'm",
+        "• TERMINAL: 2 480 000 so'm",
+        "• CLICK: 640 000 so'm"
+       ]
+      },
+      {
+       "h": "🏆 *Top mahsulotlar*",
+       "rows": [
+        "1. Shampun 400 ml — 960 000 so'm",
+        "2. Krem 50 ml — 720 000 so'm"
+       ]
+      }
+     ]
+    },
+    "historyTime": "20:00",
+    "lines": [
+     "⚠️ *KAM QOLGAN MAHSULOTLAR*",
+     "",
+     "🏪 *Kosmetika do'koni*",
+     "  🟡 Shampun 400 ml — *3* qoldi (min: 10)",
+     "  🔴 Krem 50 ml — *0* qoldi (min: 5)"
+    ],
+    "alertAt": 0.3
+   },
+   "kayfiyat": "calm"
+  },
+  {
+   "layout": "KitEnd",
+   "durBeats": 9,
+   "ovoz": "Demo uchun raos nuqta uz saytida ariza qoldiring.",
+   "props": {
+    "logo": "raos-mark.png",
+    "name": "RAOS",
+    "tagline": "Kassa · Ombor · Hisobot",
+    "cta": "Demo uchun ariza qoldiring",
+    "url": "raos.uz"
+   },
+   "kayfiyat": "excited"
+  }
+ ],
+ "rasmlar": [],
+ "musiqa_teglar": "corporate,upbeat",
+ "muqova": {
+  "bg": "rs_v4_cover_bg2.png",
+  "title": "Do'konga<br>bormasdan<br>savdoni<br>*bilasizmi?*",
+  "sub": "",
+  "center": true,
+  "logo": "raos-mark.png",
+  "wordmark": "RAOS"
+ },
+ "opisaniya": "Kechqurun 20:00. Do'kondan uzoqdasiz, telefonga xabar keldi: bugun 46 ta savdo, 2 ta qaytarish, kassada qancha naqd, qancha terminal, hammasi bitta xabarda.\nRAOS hisobotni o'zi Telegram'ga yuboradi. Kun davomida menyudan bir bosishda ko'rasiz, tovar kam qolsa ogohlantiradi.\nVideodagi raqamlar namuna.\nDemo uchun ariza: raos.uz\nIlova havolasi profilda.\n\n#raos #kassa #dokon #biznes #toshkent",
+ "jurnal_izoh": "v4 (Sardor 26.11): 25 s, haqiqiy Telegram ko'rinishi (KitTg*), telefon bir joyda, bo'sh kadrlar yo'q; diktor VoiceLab Javohir, kayfiyat teglari (sad/happy/excited/calm)",
+ "ovoz_engine": "voicelab",
+ "ovoz_tezlik": 1.0,
+ "ovoz_voice": "voice_fa56cecf-9b0b-45ba-9ec3-494efb5b301f",
+ "ovoz_model": "lison-v2",
+ "musiqa_id": "834",
+ "musiqa_start": 73.9
+}

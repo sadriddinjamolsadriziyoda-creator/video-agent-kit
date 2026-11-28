@@ -1,0 +1,6 @@
+Do'konga yangi partiya keldi: 260 ta tovar. Har birini nomi, barkodi, narxi bilan qo'lda kiritsangiz, soatlab vaqt ketadi.
+RAOS'da shablonni yuklab olasiz, tovarlarni Excel'ga yozasiz va faylni «Mahsulot import» sahifasiga tashlaysiz. Yangi tovarlar yaratiladi, borlari SKU yoki barkod bo'yicha yangilanadi. Kerak bo'lsa, jamoamiz yordam beradi.
+Videodagi raqamlar namuna.
+Demo uchun ariza: raos.uz
+
+#raos #ombor #dokon #biznes #toshkent

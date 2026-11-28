@@ -1,0 +1,296 @@
+{
+ "loyiha": "raos",
+ "nom": "IMPORT",
+ "mavzu": "Tovarlarni Excel shablon orqali bir martada kiritish (web panel: Mahsulot import)",
+ "hook_turi": "vaziyat",
+ "auditoriya": "O'zbekistondagi do'kon egasi / omborchi, yangi partiya keldi",
+ "ogriq": "har bir tovarni nomi, barkodi, narxi bilan qo'lda bittalab kiritish",
+ "insight": "tovarlar ro'yxati baribir Excel'da — bitta fayl bilan kiritish mumkin",
+ "nega_loyiha": "28.11 kontent rejasi: tovar import (26.11 hisobot reeli bilan bir uslubda: haqiqiy ekran ko'rinishi, 20–25 s)",
+ "nega_mavzu": "fakt koddan (origin/main c562f5c6): web catalog/import/page.tsx + uz.json matnlari, shablon ustunlari product-import.service.ts ('Import shablon' varag'i), XLSX/CSV 15 MB, yaratildi/yangilandi (SKU/barkod bo'yicha), toast 'Import muvaffaqiyatli'",
+ "referens": "-",
+ "vizual_konsepsiya": "odamsiz, bitta uslub (navy + cyan, Montserrat sarlavhalar); oyna bir joyda turadi: Excel'da shablon to'ladi → brauzerda app.raos.uz 'Mahsulot import' sahifasiga fayl sudraladi → 'Import qilish' → natijalar + toast; raqamlar NAMUNA; oxirida yirik RAOS logosi + bitta CTA",
+ "ovoz_speaker": 1,
+ "sahnalar": [
+  {
+   "layout": "KitText",
+   "durBeats": 8,
+   "ovoz": "Yangi tovar keldi… Hammasini qo‘lda yozasizmi?",
+   "props": {
+    "lines": [
+     "Yangi tovar keldi.",
+     "Hammasini *qo'lda*",
+     "*yozasizmi?*"
+    ],
+    "size": 112,
+    "linesAt": [
+     0.2,
+     5.1,
+     7.4
+    ]
+   },
+   "kayfiyat": "sad"
+  },
+  {
+   "layout": "KitExcel",
+   "durBeats": 8,
+   "ovoz": "Tovarlarni Excel shablonga bitta faylda yozasiz.",
+   "props": {
+    "kicker": "1-qadam · shablon",
+    "headline": "Tovarlarni *Excel'ga* yozing",
+    "fileName": "tovarlar.xlsx",
+    "sheetName": "Import shablon",
+    "columns": [
+     "Nomi",
+     "SKU",
+     "Barkod",
+     "Narx (so'm)",
+     "Tannarx",
+     "O'lchov",
+     "Kategoriya",
+     "Min zaxira"
+    ],
+    "rows": [
+     [
+      "Shampun 400 ml",
+      "SHM-400",
+      "4780012345671",
+      "48000",
+      "36000",
+      "dona",
+      "Soch",
+      "10"
+     ],
+     [
+      "Krem 50 ml",
+      "KRM-050",
+      "4780012345688",
+      "72000",
+      "54000",
+      "dona",
+      "Yuz",
+      "5"
+     ],
+     [
+      "Lab bo'yog'i",
+      "LAB-012",
+      "4780012345695",
+      "55000",
+      "41000",
+      "dona",
+      "Makiyaj",
+      "5"
+     ],
+     [
+      "Tish pastasi",
+      "TP-100",
+      "4780012345701",
+      "18000",
+      "13000",
+      "dona",
+      "Gigiyena",
+      "20"
+     ],
+     [
+      "Sovun 90 g",
+      "SVN-090",
+      "4780012345718",
+      "9000",
+      "6500",
+      "dona",
+      "Gigiyena",
+      "30"
+     ],
+     [
+      "Dush geli 250 ml",
+      "DG-250",
+      "4780012345725",
+      "36000",
+      "27000",
+      "dona",
+      "Tana",
+      "10"
+     ],
+     [
+      "Yuz niqobi",
+      "YN-001",
+      "4780012345732",
+      "25000",
+      "18000",
+      "dona",
+      "Yuz",
+      "10"
+     ],
+     [
+      "Qo'l kremi 75 ml",
+      "QK-075",
+      "4780012345749",
+      "22000",
+      "16000",
+      "dona",
+      "Tana",
+      "10"
+     ],
+     [
+      "Atir 50 ml",
+      "ATR-050",
+      "4780012345756",
+      "210000",
+      "160000",
+      "dona",
+      "Atir",
+      "3"
+     ],
+     [
+      "Tirnoq loki",
+      "TL-010",
+      "4780012345763",
+      "15000",
+      "11000",
+      "dona",
+      "Makiyaj",
+      "10"
+     ],
+     [
+      "Soch moyi 100 ml",
+      "SM-100",
+      "4780012345770",
+      "64000",
+      "48000",
+      "dona",
+      "Soch",
+      "5"
+     ],
+     [
+      "Dezodorant",
+      "DZ-150",
+      "4780012345787",
+      "32000",
+      "24000",
+      "dona",
+      "Tana",
+      "10"
+     ],
+     [
+      "Bolalar shampuni",
+      "BSH-200",
+      "4780012345794",
+      "41000",
+      "30000",
+      "dona",
+      "Soch",
+      "10"
+     ],
+     [
+      "Ko'z qalami",
+      "KQ-001",
+      "4780012345800",
+      "19000",
+      "14000",
+      "dona",
+      "Makiyaj",
+      "10"
+     ],
+     [
+      "Quyosh kremi 50 ml",
+      "QK-SPF",
+      "4780012345817",
+      "88000",
+      "66000",
+      "dona",
+      "Yuz",
+      "5"
+     ]
+    ],
+    "rowsAt": 0.6,
+    "rowStep": 0.4
+   },
+   "kayfiyat": "calm",
+   "tezlik": 1.1,
+   "ovoz_tempo": 1.05
+  },
+  {
+   "layout": "KitWebUpload",
+   "durBeats": 8,
+   "ovoz": "Faylni Raosga tashlab, import tugmasini bosasiz.",
+   "props": {
+    "kicker": "2-qadam · RAOS",
+    "headline": "Faylni *tashlang*, bitta tugma",
+    "fileName": "tovarlar.xlsx",
+    "fileSize": "18.4 KB",
+    "moveAt": 0.2,
+    "dropAt": 2.3,
+    "clickAt": 5.4,
+    "clickXY": [
+     640,
+     1310
+    ]
+   },
+   "kayfiyat": "happy"
+  },
+  {
+   "layout": "KitWebResult",
+   "durBeats": 8,
+   "ovoz": "Yangi tovarlar yaratiladi, borlari yangilanadi.",
+   "props": {
+    "kicker": "Natija",
+    "headline": "Yangilari yaratiladi, borlari *yangilanadi*",
+    "created": 248,
+    "updated": 12,
+    "toastAt": 0.6
+   },
+   "kayfiyat": "excited"
+  },
+  {
+   "layout": "KitText",
+   "durBeats": 6,
+   "ovoz": "Kerak bo‘lsa, jamoamiz yordam beradi.",
+   "props": {
+    "kicker": "Yordam",
+    "lines": [
+     "Kerak bo'lsa —",
+     "*jamoamiz*",
+     "*yordam beradi*"
+    ],
+    "size": 108,
+    "linesAt": [
+     0.3,
+     1.2,
+     1.7
+    ]
+   },
+   "kayfiyat": "calm"
+  },
+  {
+   "layout": "KitEnd",
+   "durBeats": 9,
+   "ovoz": "Demo uchun raos nuqta uz saytida ariza qoldiring.",
+   "props": {
+    "logo": "raos-mark.png",
+    "name": "RAOS",
+    "tagline": "Kassa · Ombor · Hisobot",
+    "cta": "Demo uchun ariza qoldiring",
+    "url": "raos.uz"
+   },
+   "kayfiyat": "excited"
+  }
+ ],
+ "rasmlar": [],
+ "musiqa_teglar": "corporate,upbeat",
+ "muqova": {
+  "bg": "rs_import_cover_bg2.png",
+  "title": "Tovarlarni<br>Excel'dan<br>bir martada<br>*kiriting*",
+  "sub": "",
+  "center": true,
+  "logo": "raos-mark.png",
+  "wordmark": "RAOS"
+ },
+ "opisaniya": "Do'konga yangi partiya keldi: 260 ta tovar. Har birini nomi, barkodi, narxi bilan qo'lda kiritsangiz, soatlab vaqt ketadi.\nRAOS'da shablonni yuklab olasiz, tovarlarni Excel'ga yozasiz va faylni «Mahsulot import» sahifasiga tashlaysiz. Yangi tovarlar yaratiladi, borlari SKU yoki barkod bo'yicha yangilanadi. Kerak bo'lsa, jamoamiz yordam beradi.\nVideodagi raqamlar namuna.\nDemo uchun ariza: raos.uz\n\n#raos #ombor #dokon #biznes #toshkent",
+ "jurnal_izoh": "28.11 import: haqiqiy ekran ko'rinishi (KitExcel, KitWebUpload, KitWebResult), oyna bir joyda; diktor VoiceLab Javohir, kayfiyat teglari (sad/happy/excited/calm); 26.11 hisobot v4 bilan juft",
+ "ovoz_engine": "voicelab",
+ "ovoz_tezlik": 1.0,
+ "ovoz_voice": "voice_fa56cecf-9b0b-45ba-9ec3-494efb5b301f",
+ "ovoz_model": "lison-v2",
+ "musiqa_id": "724",
+ "musiqa_start": 1.0
+}
